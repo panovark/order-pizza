@@ -7,7 +7,7 @@ const App = () => {
   return (
     <StrictMode>
       <div>
-        <h1>Gorlami & Decoco</h1>
+        <h1 className="logo">Gorlami & Decoco</h1>
         <Order />
         <PizzaOfTheDay />
       </div>
