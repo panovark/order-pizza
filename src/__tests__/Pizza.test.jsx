@@ -4,7 +4,7 @@ import Pizza from "../Pizza";
 
 afterEach(cleanup);
 
-test("alt test renders on Pizza image", async () => {
+test("alt text renders on Pizza image", async () => {
   const name = "My Favorite Pizza";
   const src = "https://picsum.photos/200";
   const screen = render(
@@ -22,5 +22,5 @@ test("to have image if none is provided", async () => {
   );
 
   const img = screen.getByRole("img");
-  expect(img.source.not.toBe(""));
+  expect(img.src).not.toBe("");
 });
