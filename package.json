@@ -8,7 +8,8 @@
     "preview": "vite preview",
     "format": "prettier --write \"src/**/*.{js,jsx,css}\"",
     "test": "vitest",
-    "lint": "eslint"
+    "lint": "eslint",
+    "coverage": "vitest --coverage"
   },
   "keywords": [],
   "type": "module",
