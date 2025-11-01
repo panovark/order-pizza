@@ -7,3 +7,4 @@
 **/.vscode/
 **/.idea/
 *.log
+*.gen.ts
